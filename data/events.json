@@ -40,23 +40,8 @@
     "ef4547321541c9f4ad9d",
     "f1862e2db218262d3173"
   ],
-  "last_seen": "2026-11-28T23:41:15.312101+00:00",
+  "last_seen": "2026-11-29T07:27:49.814127+00:00",
   "current_events": [
-    {
-      "date": "2026-11-28T19:00:00",
-      "title": "Boris Brejcha @ Hanover Fairground",
-      "location": "Hanover Fairground Hannover, Germany",
-      "url": "https://www.bandsintown.com/e/109107965",
-      "ticket_url": "https://www.digistore24.com/product/715754",
-      "organizer": "Boris Brejcha",
-      "city": "Hannover, Germany",
-      "lat": "52.32294839999999",
-      "lon": "9.804915",
-      "id": "44109d903e4233fa7d2c",
-      "legacy_id": "15d33b3534d28dfe9540",
-      "ticket_tracking_url": "https://www.bandsintown.com/t/109107965?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
-      "ticket_provider": "www.digistore24.com"
-    },
     {
       "date": "2026-12-01T12:00:00",
       "title": "Boris Brejcha @ Lisbon Congress Centre",
