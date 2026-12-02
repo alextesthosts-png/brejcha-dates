@@ -40,23 +40,8 @@
     "ef4547321541c9f4ad9d",
     "f1862e2db218262d3173"
   ],
-  "last_seen": "2026-12-01T16:09:22.599321+00:00",
+  "last_seen": "2026-12-02T15:08:27.801162+00:00",
   "current_events": [
-    {
-      "date": "2026-12-01T12:00:00",
-      "title": "Boris Brejcha @ Lisbon Congress Centre",
-      "location": "Lisbon Congress Centre Lisboa, Portugal",
-      "url": "https://www.bandsintown.com/e/1040487951",
-      "ticket_url": "https://dice.fm/event/dkmb96-boris-brejcha-lisbon-2026-new-date-venue-1st-dec-tbc-lisboa-lisbon-tickets?click_id=Yr8_czS6TR6cwiq-Yy1qwQ&pid=530cb286&_branch_match_id=1645705507859871126&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAAwXBOw6DMAwA0NuwQYCWNKoUdeAE%2FSxMEbENWPwNUlQGzs573b4v21Opgac%2BQQZKmlGVjxrNvQA0PnvBwNA7RluJcXB89e%2BjIfAaV%2F9sDe9oYbTFLQWfGx2dQg2J8NQ6L3PYSGzZyTzSBQgiY1VoAAAA",
-      "organizer": "Boris Brejcha",
-      "city": "Lisboa, Portugal",
-      "lat": "38.6989489",
-      "lon": "-9.184230099999999",
-      "id": "2ff42f0f319e2dc7bd09",
-      "legacy_id": "b4adabbb8f84fd3485ca",
-      "ticket_tracking_url": "https://www.bandsintown.com/t/1040487951?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
-      "ticket_provider": "dice.fm"
-    },
     {
       "date": "2026-12-12T19:00:00",
       "title": "Boris Brejcha @ Quake Arena",
