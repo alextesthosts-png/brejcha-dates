@@ -38,9 +38,10 @@
     "dccfa39320035708f4c4",
     "ef3419419962ebada03e",
     "ef4547321541c9f4ad9d",
-    "f1862e2db218262d3173"
+    "f1862e2db218262d3173",
+    "ffdd1264f68530422002"
   ],
-  "last_seen": "2026-12-08T04:24:11.972574+00:00",
+  "last_seen": "2026-12-08T18:25:12.775695+00:00",
   "current_events": [
     {
       "date": "2026-12-12T19:00:00",
@@ -88,7 +89,7 @@
       "ticket_provider": "thumpn.com"
     },
     {
-      "date": "2026-12-19T15:00:00",
+      "date": "2026-12-20T15:00:00",
       "title": "Boris Brejcha @ Aquatica Ground",
       "location": "Aquatica Ground Dhapa Manpur P, India",
       "url": "https://www.bandsintown.com/e/109181094",
@@ -98,7 +99,7 @@
       "lat": "22.5638032",
       "lon": "88.4648752",
       "id": "7b87861c39230cef48b2",
-      "legacy_id": "9119ad1c676167abcc98",
+      "legacy_id": "beadf7ad59e1c3189494",
       "ticket_tracking_url": "https://www.bandsintown.com/t/109181094?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
       "ticket_provider": "www.skillboxes.com"
     },
@@ -208,6 +209,21 @@
       "ticket_provider": "gravitycph.dk"
     },
     {
+      "date": "2027-06-05T13:00:00",
+      "title": "Boris Brejcha @ Stadsblokken",
+      "location": "Stadsblokken Arnhem, Netherlands",
+      "url": "https://www.bandsintown.com/e/109256529",
+      "ticket_url": "https://freeyourmindfestival.nl/events/free-your-mind-festival-2027/",
+      "organizer": "Boris Brejcha",
+      "city": "Arnhem, Netherlands",
+      "lat": "51.9768042",
+      "lon": "5.9001962",
+      "id": "ffdd1264f68530422002",
+      "legacy_id": "e312b37c227f010284cd",
+      "ticket_tracking_url": "https://www.bandsintown.com/t/109256529?affil_code=&app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=700&ticket_id=2063974838&utm_campaign=ticket_tktpp&utm_medium=web&utm_source=widget",
+      "ticket_provider": "freeyourmindfestival.nl"
+    },
+    {
       "date": "2027-06-11T19:00:00",
       "title": "Boris Brejcha @ Marshall Józef Piłsudski's Municipal Stadium of Legia Warsaw",
       "location": "Marshall Józef Piłsudski's Municipal Stadium of Legia Warsaw Warszawa, Poland",
@@ -253,6 +269,7 @@
     "19c67a2a8bd2b14ad931": "2026-11-03T19:03:07.348349+00:00",
     "897570fa650117c68a07": "2026-11-03T21:56:32.162582+00:00",
     "7b87861c39230cef48b2": "2026-11-19T13:32:10.900225+00:00",
-    "ef3419419962ebada03e": "2026-11-20T10:16:19.645443+00:00"
+    "ef3419419962ebada03e": "2026-11-20T10:16:19.645443+00:00",
+    "ffdd1264f68530422002": "2026-12-08T18:24:42.753218+00:00"
   }
 }
