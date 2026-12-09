@@ -41,7 +41,7 @@
     "f1862e2db218262d3173",
     "ffdd1264f68530422002"
   ],
-  "last_seen": "2026-12-08T18:25:12.775695+00:00",
+  "last_seen": "2026-12-09T05:45:42.237963+00:00",
   "current_events": [
     {
       "date": "2026-12-12T19:00:00",
@@ -220,7 +220,7 @@
       "lon": "5.9001962",
       "id": "ffdd1264f68530422002",
       "legacy_id": "e312b37c227f010284cd",
-      "ticket_tracking_url": "https://www.bandsintown.com/t/109256529?affil_code=&app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=700&ticket_id=2063974838&utm_campaign=ticket_tktpp&utm_medium=web&utm_source=widget",
+      "ticket_tracking_url": "https://www.bandsintown.com/t/109256529?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
       "ticket_provider": "freeyourmindfestival.nl"
     },
     {
