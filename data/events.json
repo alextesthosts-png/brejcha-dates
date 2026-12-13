@@ -41,23 +41,8 @@
     "f1862e2db218262d3173",
     "ffdd1264f68530422002"
   ],
-  "last_seen": "2026-12-13T05:58:32.200673+00:00",
+  "last_seen": "2026-12-13T21:35:01.468417+00:00",
   "current_events": [
-    {
-      "date": "2026-12-13T17:00:00",
-      "title": "Boris Brejcha @ Leisure Valley Park",
-      "location": "Leisure Valley Park Gurugram, India",
-      "url": "https://www.bandsintown.com/e/109185624",
-      "ticket_url": "https://thumpn.com/event/RNKKCF/fold-festival-gurugram?utm_source=bandsintown&utm_medium=partner_feed&utm_campaign=fold-festival-gurugram",
-      "organizer": "Boris Brejcha",
-      "city": "Gurugram, India",
-      "lat": "28.4697441",
-      "lon": "77.06617419999999",
-      "id": "ef3419419962ebada03e",
-      "legacy_id": "5ae615c50e4e5cfb44aa",
-      "ticket_tracking_url": "https://www.bandsintown.com/t/109185624?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
-      "ticket_provider": "thumpn.com"
-    },
     {
       "date": "2026-12-18T14:00:00",
       "title": "Boris Brejcha @ District Arena @ Terraform",
