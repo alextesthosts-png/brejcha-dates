@@ -41,23 +41,8 @@
     "f1862e2db218262d3173",
     "ffdd1264f68530422002"
   ],
-  "last_seen": "2026-12-17T19:49:07.868675+00:00",
+  "last_seen": "2026-12-18T17:43:27.545720+00:00",
   "current_events": [
-    {
-      "date": "2026-12-18T14:00:00",
-      "title": "Boris Brejcha @ District Arena @ Terraform",
-      "location": "District Arena @ Terraform Bengaluru, India",
-      "url": "https://www.bandsintown.com/e/109103732",
-      "ticket_url": "https://thumpn.com/event/WZ2U98/circus-bengaluru-2026?utm_source=bandsintown&utm_medium=partner_feed&utm_campaign=circus-bengaluru-2026",
-      "organizer": "Boris Brejcha",
-      "city": "Bengaluru, India",
-      "lat": "13.1741517",
-      "lon": "77.59613949999999",
-      "id": "465f0d731cfaec243f2e",
-      "legacy_id": "0cfa8ffb014486470d88",
-      "ticket_tracking_url": "https://www.bandsintown.com/t/109103732?app_id=99d348e5aadcf8646ea1950b646b96f4&came_from=209",
-      "ticket_provider": "thumpn.com"
-    },
     {
       "date": "2026-12-20T15:00:00",
       "title": "Boris Brejcha @ Aquatica Ground",
